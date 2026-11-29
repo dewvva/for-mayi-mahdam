@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f4e9dc">
+  <meta name="description" content="A little love letter, made just for you.">
+  <title>Teruntuk, Mayi ♡</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@400;500;600;700&family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;1,500;1,600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="site-shell">
+    <header class="topline">
+      <span class="tiny-mark">sedikit dari banyaknya yang tak terucap</span>
+      <span class="top-date" id="todayLabel">made with love</span>
+    </header>
+
+    <section class="intro" id="intro">
+      <div class="intro-sticker sticker-star">✳</div>
+      <div class="intro-sticker sticker-heart">♡</div>
+      <p class="eyebrow">SEBAGIAN UNTUKMU YANG MAMPU TERTULIS</p>
+      <h1>Seseorang mengirimkan <br><em>sebuah surat </em>untukmu</h1>
+      <p class="intro-copy">Bersama ini, aku menyampaikan<br>salah satu tulisan yang kusimpan untukmu</p>
+      <button class="open-button" id="openLetter" type="button">
+        <span>Baca isi Surat</span><span class="button-arrow">></span>
+      </button>
+      <p class="tap-note">Psst, setelah ini ada lagunya. Jangan lupa kecilin volumenya ♡</p>
+    </section>
+
+    <section class="letter-stage hidden" id="letterStage" aria-live="polite">
+      <div class="paper-back paper-back-one"></div>
+      <div class="paper-back paper-back-two"></div>
+      <article class="letter-card">
+        <div class="tape tape-left"></div>
+        <div class="tape tape-right"></div>
+        <div class="letter-meta">
+          <span>NO. 00</span>
+          <span>♡</span>
+        </div>
+        <div class="letter-heading">
+          <span class="handwritten">Teruntuk,</span>
+          <h2 id="recipientHeading">Mayi</h2>
+        </div>
+        <div class="letter-body" id="letterBody">
+          <p>Semalam, waktu mengerjakan tugas, lagu ini muncul di shuffle. Kamu sering bilang kalau kamu bahagia saat kita bersama, tapi sayang, aku berharap kamu juga bisa melihat kalau aku sama bahagianya. Aku berterima kasih ke Tuhan setiap harinya karena aku milikmu, sayang. Kamu cantik, tapi hal pertama yang aku lihat darimu adalah kebaikan hatimu. <b>Aku tidak akan bosan mengingatkanmu kalau kamu dicintai karena dirimu apa adanya, bukan karena syarat apa pun.</b> Seperti liriknya "Oh baby you're just too loveable," mencintaimu tidak pernah sulit karena kamu sendiri begitu penuh cinta.</p>
+        </div>
+        <div class="letter-footer">
+          <div>
+            <span class="small-label">Dengan tulus,</span>
+            <p class="signature" id="senderSignature">Seven</p>
+          </div>
+          <span class="wax-seal">♡</span>
+        </div>
+        <span class="corner-doodle">✳</span>
+      </article>
+
+      <aside class="side-note note-left">
+        <span class="note-pin"></span>
+        <p>semua hal<br>kecil darimu<br>berarti.</p>
+        <span class="note-sparkle">✧</span>
+      </aside>
+      <aside class="side-note note-right">
+        <span class="polaroid-heart">♫</span>
+        <p>kehadiranmu bagai<br>alunan simfoni indah</p>
+      </aside>
+    </section>
+
+    <section class="music-section hidden" id="musicSection">
+      <div class="music-caption">
+        <span class="music-icon">♫</span>
+        <div>
+          <p class="small-label">A SONG FOR YOU</p>
+          <p class="song-title" id="songTitle">Our little soundtrack</p>
+        </div>
+      </div>
+      <div class="player-frame">
+        <div id="youtubePlayer" aria-label="YouTube music player"></div>
+      </div>
+      <p class="music-help" id="musicHelp">The song is ready. Press play if it doesn't start automatically.</p>
+    </section>
+
+    <footer class="footer hidden" id="footer">
+      <span>✳</span>
+      <span>Gracias por estar ahí siempre, te quiero con el alma.</span>
+    </footer>
+  </main>
+  <script src="script.js"></script>
+  <script src="https://www.youtube.com/iframe_api"></script>
+</body>
+</html>
